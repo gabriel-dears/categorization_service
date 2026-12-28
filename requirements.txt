@@ -7,7 +7,7 @@ fastapi==0.115.4
 fsspec==2024.10.0
 h11==0.14.0
 huggingface-hub==0.26.2
-idna==3.10
+idna==3.15
 Jinja2==3.1.4
 MarkupSafe==3.0.2
 mdurl==0.1.2
