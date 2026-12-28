@@ -4,7 +4,7 @@ astunparse==1.6.3
 certifi==2024.8.30
 charset-normalizer==3.4.0
 fastapi==0.115.4
-fsspec==2024.10.0
+fsspec==2026.6.0
 h11==0.14.0
 huggingface-hub==0.26.2
 idna==3.10
